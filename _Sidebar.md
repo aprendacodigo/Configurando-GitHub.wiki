@@ -1,4 +1,4 @@
 Versão | Número
----------------
-Primeira | 0.1
-Segunda | 1.0
+-------|-------
+Primeiro | 0.1
+Segundo | 1.0
